@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Pratik Singh&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 1115, Total PRs: 2, Total Issues: 0, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 1127, Total PRs: 2, Total Issues: 0, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 204.79139602038276;
+        stroke-dashoffset: 204.72911483953723;
       }
     }
   
